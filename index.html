@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal, calmo, claro — um documento legal escrito para pais lerem.
+   IDEA: a folha de um termo impresso, com selo de "nenhum dado coletado".
+   PICTURE: o selo/quadro-resumo no topo, que já responde a pergunta principal.
+   COLOUR and TYPE: azul-oceano da Ocean Company sobre branco; Poppins nos títulos, Inter no texto.
+   LAYOUT: coluna única de leitura, tabela de apps, seções numeradas por título. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1a24);--ink:light-dark(#14212b,#e6eef3);--muted:light-dark(#4d5f6b,#9fb3bf);
+--line:light-dark(#dde6ec,#1f3442);--azul:light-dark(#0a5c8a,#5cc2f2);--selo:light-dark(#e8f4fb,#10283a);--ok:light-dark(#0b7a4b,#5fd39a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;overflow-x:clip}
+.topo{background:var(--azul);color:#fff;padding:clamp(28px,5vw,56px) max(5vw,16px) clamp(70px,8vw,96px)}
+.topo .marca{font:600 14px/1 Poppins,sans-serif;opacity:.85;margin:0 0 14px}
+h1{font:700 clamp(32px,5vw,46px)/1.08 Poppins,sans-serif;margin:0;text-wrap:balance}
+.topo p.data{margin:12px 0 0;opacity:.85;font-size:15px}
+main{max-width:760px;margin:-56px auto 0;padding:0 max(5vw,16px) 64px}
+.selo{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:24px 26px;box-shadow:0 12px 30px -18px rgba(10,60,90,.45);display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center}
+.selo svg{width:64px;height:64px}
+.selo h2{margin:0 0 4px;font:700 21px/1.25 Poppins,sans-serif;color:var(--ok)}
+.selo p{margin:0;color:var(--muted)}
+h2{font:700 22px/1.25 Poppins,sans-serif;margin:44px 0 10px;color:var(--azul);text-wrap:balance}
+p,li{max-width:68ch}
+ul{padding-left:1.2em}li{margin:6px 0}
+table{width:100%;border-collapse:collapse;margin:14px 0 4px;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 13px/1.3 Inter,sans-serif;color:var(--muted)}
+td code{font:14px/1.4 ui-monospace,Consolas,monospace;color:var(--muted);overflow-wrap:anywhere}
+.contato{background:var(--selo);border-radius:16px;padding:18px 22px;margin-top:14px}
+.contato strong{display:block}
+footer{border-top:1px solid var(--line);margin-top:48px;padding-top:18px;color:var(--muted);font-size:14px}
+a{color:var(--azul)}
+@media(max-width:600px){.selo{grid-template-columns:1fr;text-align:left}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--muted)}}
+</style>
+</head>
+<body>
+<header class="topo">
+  <p class="marca">Ocean Company</p>
+  <h1>Política de Privacidade dos aplicativos Ocean Company</h1>
+  <p class="data">Última atualização: 2 de dezembro de 2026</p>
+</header>
+
+<main>
+  <section class="selo" aria-label="Resumo">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="currentColor" opacity=".12" style="color:var(--ok)"/><path d="M32 10l18 7v13c0 12-8 21-18 24-10-3-18-12-18-24V17z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" style="color:var(--ok)"/><path d="M23 32l6 6 12-13" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" style="color:var(--ok)"/></svg>
+    <div>
+      <h2>Nossos apps não coletam seus dados</h2>
+      <p>Não pedimos cadastro, não usamos internet, não mostramos anúncios e não compartilhamos nenhuma informação com terceiros.</p>
+    </div>
+  </section>
+
+  <h2>A quem esta política se aplica</h2>
+  <p>Esta política vale para todos os aplicativos publicados pela <strong>Ocean Company</strong> (Luiz Silva, Cuiabá – MT, Brasil) no Google Play:</p>
+  <table class="stack">
+    <thead><tr><th>Aplicativo</th><th>Identificador no Google Play</th></tr></thead>
+    <tbody>
+      <tr><td data-l="App">Song Baby</td><td data-l="ID"><code>br.com.oceancompany.songbaby</code></td></tr>
+      <tr><td data-l="App">Sound Funk</td><td data-l="ID"><code>com.br.oceancompany.soundfunk</code></td></tr>
+      <tr><td data-l="App">Sound House</td><td data-l="ID"><code>com.br.oceancompany.soundhouse</code></td></tr>
+      <tr><td data-l="App">Urso Voador (StrawberryBear)</td><td data-l="ID"><code>br.com.oceancompany.strawberrybear</code></td></tr>
+      <tr><td data-l="App">Ocean Scape</td><td data-l="ID"><code>br.com.oceancompany.oceanscape</code></td></tr>
+      <tr><td data-l="App">Zombie Hunter</td><td data-l="ID"><code>br.com.kaoiproducts.zombiehunter</code></td></tr>
+      <tr><td data-l="App">Roleta de Desafios</td><td data-l="ID"><code>br.com.oceancompany.roletadesafios</code></td></tr>
+    </tbody>
+  </table>
+
+  <h2>Quais dados coletamos</h2>
+  <p><strong>Nenhum.</strong> Os aplicativos não coletam, não transmitem e não vendem dados pessoais ou do aparelho. Em especial, eles:</p>
+  <ul>
+    <li>não pedem nome, e-mail, telefone, fotos, contatos ou localização;</li>
+    <li>não têm permissão de acesso à internet e, por isso, não enviam nada para servidores;</li>
+    <li>não exibem anúncios e não usam ferramentas de análise, rastreamento ou publicidade de terceiros;</li>
+    <li>não têm compras dentro do app nem recursos financeiros ou de saúde.</li>
+  </ul>
+
+  <h2>O que fica guardado no seu aparelho</h2>
+  <p>Alguns jogos guardam informações apenas no próprio aparelho, para o jogo funcionar:</p>
+  <ul>
+    <li><strong>Urso Voador</strong> e <strong>Ocean Scape</strong>: a maior pontuação (recorde) e as medalhas conquistadas.</li>
+    <li><strong>Zombie Hunter</strong>: usa o acelerômetro do aparelho, em tempo real, para mover o personagem. Os movimentos não são gravados.</li>
+  </ul>
+  <p>Essas informações nunca saem do aparelho e são apagadas quando o aplicativo é desinstalado ou quando você limpa os dados do app nas configurações do Android.</p>
+
+  <h2>Crianças</h2>
+  <p>Vários dos nossos aplicativos são feitos para crianças e famílias. Como não coletamos nenhum dado, também não coletamos dados de crianças. Os apps seguem a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018, art. 14), as regras do Programa para Famílias do Google Play e a lei norte-americana COPPA.</p>
+
+  <h2>Google Play</h2>
+  <p>Os aplicativos são baixados pelo Google Play. O Google pode tratar dados relacionados ao download e às atualizações segundo a sua própria política de privacidade, disponível em <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. A Ocean Company não recebe dados pessoais por esse caminho.</p>
+
+  <h2>Seus direitos</h2>
+  <p>Pela LGPD, você pode pedir informações sobre o tratamento de dados pessoais a qualquer momento. Como não guardamos nenhum dado seu, não há dados nossos para consultar, corrigir ou apagar. Para remover o que fica no aparelho, basta desinstalar o aplicativo.</p>
+
+  <h2>Mudanças nesta política</h2>
+  <p>Se algum aplicativo passar a tratar dados de outra forma, esta página será atualizada antes da nova versão ser publicada, com a nova data no topo.</p>
+
+  <h2>Contato</h2>
+  <div class="contato">
+    <strong>Ocean Company — Luiz Silva</strong>
+    Cuiabá – MT, Brasil<br>
+    E-mail: kaozin@gmail.com
+  </div>
+
+  <footer>© 2026 Ocean Company. Esta política se aplica aos aplicativos listados acima.</footer>
+</main>
+</body>
+</html>
